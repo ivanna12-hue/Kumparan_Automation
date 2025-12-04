@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Test" verbose="1">
+    <test name="LoginField">
+        <classes>
+            <class name="test.SuccessLoginTest"/>
+            <class name="test.InvalidEmailTest"/>
+            <class name="test.InvalidPassTest"/>
+            <class name="test.EmptyInputTest"/>
+            <class name="test.ForgotPassTest"/>
+        </classes>
+    </test>
+</suite>
+
